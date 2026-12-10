@@ -38,7 +38,7 @@ a { color: var(--accent); }
 
 /* ---------- Header ---------- */
 .header { border-bottom: 5px solid var(--brand); padding-bottom: 1.25rem; margin-bottom: 2rem; }
-.header-eyebrow { font-family: var(--sans); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-tertiary); margin-bottom: 6px; }
+.header-logo { display: block; height: 72px; width: auto; max-width: 100%; margin: 0 0 14px; } .auth-screen .header-logo { margin-left: auto; margin-right: auto; } .header-eyebrow { font-family: var(--sans); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-tertiary); margin-bottom: 6px; }
 .header h1 { font-size: 28px; font-weight: normal; font-family: var(--display); letter-spacing: 0.01em; color: var(--brand); }
 .header-sub { font-family: var(--sans); font-size: 13px; color: var(--ink-secondary); margin-top: 6px; line-height: 1.5; }
 .header-links { font-family: var(--sans); font-size: 12px; margin-top: 10px; }
