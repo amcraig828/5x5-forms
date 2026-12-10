@@ -1,12 +1,6 @@
-/* ==========================================================================
-   forms.css — one stylesheet for every TST form.
-   Design tokens live in :root; everything else reads from them.
-   ========================================================================== */
-
-@font-face { font-family: 'Avenir'; src: url('../fonts/Avenir-Roman.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; } @font-face { font-family: 'Avenir'; src: url('../fonts/Avenir-Oblique.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; } @font-face { font-family: 'Avenir'; src: url('../fonts/Avenir-Medium.woff2') format('woff2'); font-weight: 500 600; font-style: normal; font-display: swap; } @font-face { font-family: 'Avenir'; src: url('../fonts/Avenir-Heavy.woff2') format('woff2'); font-weight: 700 900; font-style: normal; font-display: swap; } @font-face { font-family: 'Microbrew One'; src: url('../fonts/MicrobrewOne.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; } :root {
-  --ink: #1a1a18;
-  --ink-secondary: #737474;
-  --ink-tertiary: #9a9a93;
+.section-badge {font-size: 34px;
+height: 90px;  --ink: #1a1a18;
+body .section-title { font-size: 20px; color: var(--accent); letter-spacing: 0.04em; } body .smart-prompt { font-size: 13px; color: var(--ink-secondary); } .section-badge {  --ink-tertiary: #9a9a93;
   --surface: #ffffff;
   --surface-secondary: #f7f6f2;
   --surface-tertiary: #f0efe9;
