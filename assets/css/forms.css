@@ -3,29 +3,29 @@
    Design tokens live in :root; everything else reads from them.
    ========================================================================== */
 
-:root {
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;1,400&family=Oswald:wght@400&display=swap'); :root {
   --ink: #1a1a18;
-  --ink-secondary: #5a5a55;
+  --ink-secondary: #737474;
   --ink-tertiary: #9a9a93;
   --surface: #ffffff;
   --surface-secondary: #f7f6f2;
   --surface-tertiary: #f0efe9;
   --border: #e2e0d8;
   --border-strong: #c8c6bc;
-  --accent: #2a5c45;
-  --accent-light: #e8f0ec;
+  --accent: #2f6465;
+  --accent-light: #e3ecec;
   --brand: #d24d29;
-  --emp-blue: #1a3a5c;
-  --emp-blue-light: #e8eef5;
-  --sup-green: #2a5c45;
-  --sup-green-light: #e8f0ec;
-  --warn: #8c4a1a;
-  --warn-light: #f5ece8;
-  --warn-border: #d4905a;
+  --emp-blue: #737474;
+  --emp-blue-light: #f0f1f1;
+  --sup-green: #2f6465;
+  --sup-green-light: #e3ecec;
+  --warn: #a83c1f;
+  --warn-light: #fbede9;
+  --warn-border: #d24d29;
   --radius: 8px;
   --radius-lg: 12px;
-  --serif: Georgia, 'Times New Roman', serif;
-  --sans: Arial, Helvetica, sans-serif;
+  --serif: 'Mulish', Arial, sans-serif; --display: 'Oswald', 'Arial Narrow', sans-serif;
+  --sans: 'Mulish', Arial, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -37,9 +37,9 @@ a { color: var(--accent); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- Header ---------- */
-.header { border-bottom: 2px solid var(--ink); padding-bottom: 1.25rem; margin-bottom: 2rem; }
+.header { border-bottom: 5px solid var(--brand); padding-bottom: 1.25rem; margin-bottom: 2rem; }
 .header-eyebrow { font-family: var(--sans); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-tertiary); margin-bottom: 6px; }
-.header h1 { font-size: 28px; font-weight: normal; letter-spacing: -0.02em; color: var(--brand); }
+.header h1 { font-size: 28px; font-weight: normal; font-family: var(--display); letter-spacing: 0.01em; color: var(--brand); }
 .header-sub { font-family: var(--sans); font-size: 13px; color: var(--ink-secondary); margin-top: 6px; line-height: 1.5; }
 .header-links { font-family: var(--sans); font-size: 12px; margin-top: 10px; }
 
@@ -61,7 +61,7 @@ a { color: var(--accent); }
 /* ---------- Sections ---------- */
 .section { background: var(--surface); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; margin-bottom: 1.25rem; }
 .section-header { display: flex; align-items: baseline; gap: 10px; margin-bottom: 1.25rem; flex-wrap: wrap; }
-.section-title { font-size: 17px; font-weight: normal; letter-spacing: -0.01em; color: var(--ink); }
+.section-title { font-size: 17px; font-weight: normal; font-family: var(--display); letter-spacing: 0.01em; color: var(--ink); }
 .section-badge { font-family: var(--sans); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 8px; border-radius: 4px; font-weight: bold; }
 .badge-emp { background: var(--emp-blue-light); color: var(--emp-blue); }
 .badge-sup { background: var(--sup-green-light); color: var(--sup-green); }
